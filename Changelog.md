@@ -8,7 +8,7 @@
 
 ### Version 1.9.0.28 ###
 
-  * addel labels to histogram ([issue 62](https://code.google.com/p/cyberska-image-viewer/issues/detail?id=62))
+  * addel labels to histogram ([issue 62])
   * last layout is now re-applied on browser resize ([issue 59](https://code.google.com/p/cyberska-image-viewer/issues/detail?id=59))
   * added manual edit of histogram clip values ([issue 48](https://code.google.com/p/cyberska-image-viewer/issues/detail?id=48))
   * movie player - added a more visible toggle to view more options ([issue 30](https://code.google.com/p/cyberska-image-viewer/issues/detail?id=30))
